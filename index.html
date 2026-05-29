@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Juros</title>
+    <link rel="stylesheet" href="calculadora_de_juros.css">
+
+  
+
+</head>
+
+<body>
+    <script src="calculadora_de_juros.js"></script>
+
+    <header>
+
+
+
+    </header>
+
+
+    <main>
+
+        <div class="site">
+            <h2>Calculadora de <span>Juros</span></h2><br>
+
+            <p>Descubra quanto seu dinheiro pode render ao longo do tempo, <br>
+                compare cenários, visualize o crescimento dos seus investimentos <br>
+                e entenda exatamente quanto você pagará em juros antes de tomar <br>
+                qualquer decisão financeira.</p><br>
+
+            <a href="pagina_explicativa.html"><button id="saiba">Saiba mais sobre Juros →</button></a>
+
+
+
+
+
+
+        </div>
+
+        <div class="card">
+            <h1>Calculadora de Juros</h1> <br><br>
+
+            <form action="">
+
+
+                <h2 id="capital1">Capital (R$)</h2><br>
+                <input type="number" id="capital" name="capital">
+
+                <h2 id="taxa2">Taxa (% ao Mês)</h2><br>
+                <input type="number" id="taxa" name="taxa"> 
+
+                <h2 id="tempo3">Tempo (Meses)</h2><br>
+                <input type="number" id="tempo" name="tempo"> <br>
+
+                <select name="Juros Desejado" id="jurosescolhido">
+                    <center><option selected disabled="">Selecione o Tipo de Juros</option>
+                    <option value="jurosSimples">--- Juros Simples ---</option>
+                    <option value="jurosComposto">--- Juros Composto ---</option></center>
+                </select><br><br>
+
+                <button type="button" onclick="calcularJuros()">Enviar</button>
+
+                <center><h5 id="resultado"></h5><br></center>
+
+                <button onclick="limparDados()">Novo Cálculo</button>
+
+            </form>
+        </div>
+
+    </main>
+
+    <footer>
+
+
+    </footer>
+
+</body>
+
+</html>

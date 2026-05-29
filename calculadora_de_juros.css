@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./Imagens/fundo_roxo.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h1 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    color: aliceblue;
+    padding: 20px;
+    position: absolute;
+    top: 14px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+
+}
+
+.site {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+
+    position: absolute;
+    left: 80px;
+    top: 50px;
+}
+
+.card {
+    background: linear-gradient(450deg, #8610ad, #460a62, #220630, #13031c);
+    width: 380px;
+    height: 560px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+
+    position: absolute;
+    top: 60px;
+    gap: 30px;
+}
+
+h2 {
+    color: rgb(241, 239, 239);
+}
+
+span {
+    color: #7129b9;
+}
+
+p {
+    color: rgb(240, 240, 240);
+}
+
+#saiba {
+    width: 200px;
+    height: 30px;
+    background: none;
+    color: white;
+}
+
+#capital1 {
+    color: aliceblue;
+    position: relative;
+    font-size: 17px ;
+    left: 0px;
+    top: 20px;
+}
+
+
+#taxa2 {
+    color: aliceblue;
+    position: relative;
+    top: 10px;
+    font-size: 17px;
+    top: 20px;
+}
+
+
+#tempo3 {
+    color: aliceblue;
+    position: relative;
+    top: 10px;
+    font-size: 17px;
+    top: 20px
+
+}
+
+input {
+    width: 270px;
+    
+    padding: 5px;
+    border: 2px solid indigo;
+    border-radius: 4px;
+    background-color: #1e1e2f;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s;
+    width: 300px;
+    height: 32px;
+}
+
+input :hover {
+    border: 1px;
+    border-color: #220630;
+}
+
+select {
+    position: relative;
+    left: 35px;
+    width: 220px;
+    padding: 10px;
+    border: 2px solid indigo;
+    border-radius: 4px;
+    background-color: #1e1e2f;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s;
+   
+    
+}
+
+
+select:hover {border-color: #818cf8;
+}
+
+select:focus{
+    box-shadow: 0 0 10px #7129b9;
+}
+
+button{
+   width: 270px;
+  padding: 5px;
+  border: 2px solid indigo;
+  border-radius: 4px;
+  background-color: #1e1e2f;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  outline: none;
+  transition: 0.3s;
+  position: relative;
+  left: 15px;
+}
+
+button:hover {
+    scale: 1.1;
+    border-color: #818cf8;
+    transition-delay: 1ms;
+    transition-duration: 300ms;
+
+}
+
+
+button:focus{
+      box-shadow: #818cf8; 
+}
+  
+form{
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+}
+    
+h5{
+    color: aliceblue;
+    background-color: #1e1e2f;
+    border-radius: 5px;
+    border: 2px solid #7129b9 ;
+    width: 320px;
+    height: 70px;
+
+    position: absolute;
+    left: 30px;
+    bottom: 20px;
+    padding: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
