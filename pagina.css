@@ -15,7 +15,6 @@
       #2D0A3A 60%,
       #4A145A 100%
       );
-
       color:white;}
 
 
@@ -81,6 +80,7 @@
 
       .juros-texto span{
       color:#d15cff;
+      font-family: Georgia, 'Times New Roman', Times, serif;
     }
 
         .juros-texto p{
@@ -180,6 +180,7 @@
       text-align:center;
       color:#f0b3ff;
       font-weight:bold;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     }
 
 
@@ -210,11 +211,11 @@
     }
 
       footer{
-      padding:60px 0;
+      padding:30px ;
       text-align:center;
       color:#cfcfcf;
       border-top:1px solid rgba(255,255,255,.08);
-      margin-top:80px;
+      margin-top:30px;
     }
 
 
@@ -234,4 +235,69 @@
       }
 
     
-    
+    @media(max-width: 600px){
+      .logo{
+        font-size: 16px;
+      }
+      .logo span{
+        padding: 4px;
+      }
+      
+
+      ul{
+        gap: 15px;
+        font-size: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        align-content: center;
+        top: 60px;
+        padding-left: 60px;
+        
+      }
+
+      ul li a{
+        font-size: 13px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .juros-texto h1{
+        font-size: 35px;
+      }
+      .cards{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      #aprenda{
+        font-size: 10px;
+      }
+
+      .card p{
+        font-size: 16px;
+      }
+      
+      .formula{
+        padding: 10px;
+      }
+      
+      table{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+      }
+
+      footer{
+        height: -5px;
+      }
+
+      #pcontato{
+        font-size: 14px;
+      
+      }
+    }
